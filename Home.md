@@ -69,4 +69,5 @@ For distribution WrmOS under other licensing please mail to sergey.worm@gmail.co
 
 ## 7. Contacts
 
-Sergey Worm sergey.worm@gmail.com
+* Sergey Worm sergey.worm@gmail.com
+* [wrmlab.org](wrmlab.org)
