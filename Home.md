@@ -67,3 +67,6 @@ For distribution WrmOS under other licensing please mail to sergey.worm@gmail.co
 * [How to get toolchain]()
 * [Simplest project Hello World]()
 
+## 7. Contacts
+
+Sergey Worm sergey.worm@gmail.com
