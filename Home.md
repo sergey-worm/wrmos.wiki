@@ -40,8 +40,8 @@ Other properties are listed below:
 The main document for L4 microkernel is [L4 Kernel Reference Manual Version X.2](http://l4hq.org/docs/manuals/l4-x2-r6.pdf). It describes kernel API, ABI and principles of L4 Operation System.
 
 WrmOS documentation consists from next clauses:
-1. [Build system]()
-1. [Configuration]()
+1. [Build system](/sergey-worm/wrmos/wiki/1.-Build-system)
+1. [Configuration](/sergey-worm/wrmos/wiki/2.-Configuration)
 1. [Bootloader]()
 1. [Kernel]()
 1. [Root-pager Sigma0]()
