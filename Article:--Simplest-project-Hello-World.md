@@ -10,7 +10,7 @@ See the article [How to get toolchain](https://wrmlab.org/articles/toolchain) fo
 
 Clone repository from github:
 
-`git clone https://github.com/wrmlab/wrmos.git`
+    git clone https://github.com/wrmlab/wrmos.git
 
 or download [zip archive](https://github.com/wrmlab/wrmos/archive/master.zip).
 
@@ -65,17 +65,17 @@ See the article [How to get toolchain](https://wrmlab.org/articles/toolchain) fo
 
 Clone repository from github:
 
-`git clone https://github.com/wrmlab/wrmos.git`
+    git clone https://github.com/wrmlab/wrmos.git
 
 or download [zip archive](https://github.com/wrmlab/wrmos/archive/master.zip).
 
 ### Step 2.3. Create external project directory
 
-`mkdir my_project`
+    mkdir my_project
 
 ### Step 2.4. Create application directory
 
-`mkdir -p my_project/app/my_hello`
+    mkdir -p my_project/app/my_hello
 
 ### Step 2.5. Create application source file my_project/app/my_hello/main.cpp
 
@@ -125,7 +125,7 @@ or download [zip archive](https://github.com/wrmlab/wrmos/archive/master.zip).
 
 ### Step 2.7. Create project configuration directory
 
-`mkdir -p my_project/cfg/prj`
+    mkdir -p my_project/cfg/prj
 
 ### Step 2.8. Create project configuration file my_project/cfg/prj/hello.prj
 
@@ -151,7 +151,7 @@ or download [zip archive](https://github.com/wrmlab/wrmos/archive/master.zip).
 
 ### Step 2.9. Create Alpha configuration directory
 
-`mkdir -p my_project/cfg/alph`
+    mkdir -p my_project/cfg/alph
 
 ### Step 2.10. Create Alpha's run-time configuration file my_project/cfg/alph/hello.alph
 
