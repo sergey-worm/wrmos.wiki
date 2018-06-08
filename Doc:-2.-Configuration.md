@@ -156,9 +156,10 @@ The named memory table has the view:
 Named memory table describes of named memory regions. Named memory needs to allows to user applications use memory with required properties - size, access permissions, cached or not, contiguous or not. Table starts from key word MEMORY. Every table row corresponds to one memory region. Table consists from 5 columns:
 
     Column  Field name  Description
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     1       name        Name of memory region. This name will be used by user application to get access to it.
     2       size        Size of memory region in bytes.
-    3       access      Access permissions of memory region. Value may be combination of characters - 'r', 'w' and 'x'.
+    3       access      Access permissions of memory region. Value may be combination of: 'r', 'w' and 'x'.
     4       cached      Cached flag of memory region. 0 - not cached, 1 - cached.
     5      contiguous   Contiguous flag of memory region. 0 - not contiguous, 1 - contiguous.
 
