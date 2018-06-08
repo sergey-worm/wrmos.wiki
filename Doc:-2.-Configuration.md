@@ -31,6 +31,7 @@ While building in Makefiles and configuration files are available the next varia
 Project configuration file is locate in cfg/prj directory and must contents the next parameters:
 
     Parameter    Description                           Example
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     plt_file     Path to platform configuration file.  plt_file = $(wrmdir)/cfg/plt/x86-qemu-q35.plt
     gccprefix    Prefix for GCC toolchain.             gccprefix = i686-linux-
     usr_lib_dbg  Debug flags for libraries.            usr_lib_dbg = 1
@@ -49,6 +50,7 @@ After all parameters must be including of cfg/base.cfg file:
 Platform configuration file is locate in cfg/plt directory and must contents the next parameters:
 
     Parameter         Description                            Example
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     System parameters:
     arch              Target CPU architecture.               arch = x86
     arch_ver          Version of target CPU architecture.    arch_ver = armv7-a
@@ -184,6 +186,7 @@ The application table has the view:
 Application table describes of user application and there parameters. This will use by root-task Alpha to start applications on system startup. Every application description is started by line with character '{' and terminated by line with character '}'. Between  this lines there is a application parameters. Every parameter there is in separate line. Parameter starts from "parameter-name:", after that there is a parameter value. There are the next parameters:
 
     Name             Mandatory  Description
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     name             mandatory  Application name.
     short_name       mandatory  Application short name - 4 characters. It is used to prefixed application output.
     file_path        mandatory  Path to executable file path in RAMFS. It has view "ramfs:/filename.elf".
