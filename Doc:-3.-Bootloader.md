@@ -12,6 +12,7 @@ Bootloader is the first part of WrmOS witch is executed on target CPU. The follo
 Bootloader has the next configuration parameters:
 
     Name              Location                     Description
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     usr_ldr_dbg       cfg/prj/<project-name>.prj   Bootloader debug flag.
     ldr_uart_paddr    cfg/plt/<platform-name>.prj  Bootloader UART physical address.
     ldr_uart_bitrate  cfg/plt/<platform-name>.prj  Bootloader UART bitrate.
