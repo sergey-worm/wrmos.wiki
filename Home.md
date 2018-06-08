@@ -42,17 +42,21 @@ The main document for L4 microkernel is [L4 Kernel Reference Manual Version X.2]
 WrmOS documentation consists from next clauses:
 1. [Build system](/sergey-worm/wrmos/wiki/1.-Build-system)
 1. [Configuration](/sergey-worm/wrmos/wiki/2.-Configuration)
-1. [Bootloader]()
-1. [Kernel]()
-1. [Root-pager Sigma0]()
-1. [Root-task Alpha]()
-1. [WrmOS API]()
+1. [Bootloader](/sergey-worm/wrmos/wiki/Doc:-3.-Bootloader)
+1. [Kernel](/sergey-worm/wrmos/wiki/Doc:-4.-Kernel)
+1. [Root-pager Sigma0](/sergey-worm/wrmos/wiki/Doc:-5.-Root-pager-Sigma0)
+1. [Root-task Alpha](/sergey-worm/wrmos/wiki/Doc:-6.-Root-task-Alpha)
+1. [WrmOS API](/sergey-worm/wrmos/wiki/Doc:-7.-WrmOS-API)
 
 ## 4. Downloads
 
 WrmOS sources can by downloaded from github.
 
-`git clone https://github.com/wrmlab/wrmos.git`
+    git clone https://github.com/sergey-worm/wrmos.git
+
+or
+
+    git clone https://github.com/wrmlab/wrmos.git
 
 ## 5. Licensing
 
@@ -64,10 +68,10 @@ For distribution WrmOS under other licensing please mail to sergey.worm@gmail.co
 
 ## 6. Articles
 
-* [How to get toolchain]()
-* [Simplest project Hello World]()
+* [How to get toolchain](https://wrmlab.org/articles/toolchain)
+* [Simplest project Hello World](/sergey-worm/wrmos/wiki/Article:--Simplest-project-Hello-World)
 
 ## 7. Contacts
 
 * Sergey Worm sergey.worm@gmail.com
-* [wrmlab.org](wrmlab.org)
+* [wrmlab.org](https://wrmlab.org)
