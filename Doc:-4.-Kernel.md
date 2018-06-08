@@ -1,6 +1,6 @@
 ## 4.1 Overview
 
-The main document for L4 microkernel is L4 Kernel Reference Manual Version X.2. It describes kernel API, ABI and principles of L4 Operation System.
+The main document for L4 microkernel is [L4 Kernel Reference Manual Version X.2](http://l4hq.org/docs/manuals/l4-x2-r6.pdf). It describes kernel API, ABI and principles of L4 Operation System.
 
 Kernel is the core part of WrmOS witch is executed on target CPUs in privileged mode. The following actions must be doing by kernel:
 
@@ -35,7 +35,7 @@ Kernel has the next configuration parameters:
 
 Full description of L4 system calls there is in [L4 Kernel Reference Manual Version X.2](http://l4hq.org/docs/manuals/l4-x2-r6.pdf). Short description of system calls is listed below:
 
-    System call         Privileged     L4 API                   Dwscription
+    System call         Privileged     L4 API                   Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     Kernel Interface    any            l4_kip()                 Get Kernel Interface Page.
     Exchange Registers  any            l4_exchange_registers() 	Read or modify thread parameters.
