@@ -4,10 +4,10 @@ In accordance [L4 Kernel Reference Manual Version X.2](http://l4hq.org/docs/manu
 
 The following actions must be doing by Sigma0:
 
-1. read memory resource list from KIP memory descriptors;
-1. create address space and thread for root-task Alpha and run it;
-1. process pagefault requests from Alpha in runtime;
-1. process Sigma0 protocol requests from Alpha in runtime.
+* read memory resource list from KIP memory descriptors;
+* create address space and thread for root-task Alpha and run it;
+* process pagefault requests from Alpha in runtime;
+* process Sigma0 protocol requests from Alpha in runtime.
 
 ## 5.2 Configuration parameters
 
