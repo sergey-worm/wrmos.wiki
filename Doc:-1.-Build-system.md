@@ -30,13 +30,13 @@ Project parameters can be specified in cfg/prj/project-file-name.prj. Project pa
 * applications list
 * Alpha run-time configuration
 
-See [configuration]() clause for detail.
+See [configuration](https://github.com/sergey-worm/wrmos/wiki/Doc:-2.-Configuration) clause for detail.
 
 ## 1.3 Build options
 
 Build options are command line or shell environment variables. Generally build starts by such command:
 
-`make build P=cfg/prj/hello-qemu-x86.prj B=../build/hello-qemu-x86 -j`
+    make build P=cfg/prj/hello-qemu-x86.prj B=../build/hello-qemu-x86 -j
 
 Build system support the next options:
 
@@ -53,19 +53,20 @@ Before building need to create project configuration file. See configuration cla
 
 Build starts by command:
 
-`make build P=cfg/prj/hello-qemu-x86.prj B=../build/hello-qemu-x86 -j`
+    make build P=cfg/prj/hello-qemu-x86.prj B=../build/hello-qemu-x86 -j
 
 Intermediate build files (generated headers, objects, ELFs) will be in build directory that was specified. The main building result is bootloader executable file:
 
-`../build/hello-qemu-x86/ldr/bootloader.elf`
+    ../build/hello-qemu-x86/ldr/bootloader.elf
 
 or bootloader disk image:
 
-`../build/hello-qemu-x86/ldr/bootloader.img`
+    ../build/hello-qemu-x86/ldr/bootloader.img
 
 This file may be loaded on target board or run on QEMU virtual machine:
 
-`qemu-system-i386 -display none -serial stdio -drive format=raw,file=$(realpath ../build/hello-qemu-x86/ldr/bootloader.img)`
+    qemu-system-i386 -display none -serial stdio -drive \
+                     format=raw,file=$(realpath ../build/hello-qemu-x86/ldr/bootloader.img)
 
 ## 1.5 Building of external project
 
@@ -87,8 +88,9 @@ For this need to create external directory such is describing below:
 
 and to specify building option _E=<ext-project-dir>_ while run building:
 
-`make build P=<ext-project-dir>/cfg/prj/hello-qemu-x86.prj B=../build/hello-qemu-x86 E=<ext-project-dir> -j`
+    make build P=<ext-project-dir>/cfg/prj/hello-qemu-x86.prj \
+               B=../build/hello-qemu-x86 E=<ext-project-dir> -j
 
 In this case build system will use configuration, libraries and applications from _<ext-project-dir>_. If original WrmOS directory is containing libraries and applications with same name as _<ext-project-dir>_, build system will use instance from _<ext-project-dir>_. This allows to override original WrmOS instances.
 
-See additional information in the article [Simplest project Hello World]().
+See additional information in the article [Simplest project Hello World](https://github.com/sergey-worm/wrmos/wiki/Article:--Simplest-project-Hello-World).
