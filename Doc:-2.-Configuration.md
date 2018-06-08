@@ -192,7 +192,7 @@ Application table describes of user application and there parameters. This will 
     aspaces_max      mandatory  Number of address spaces allowed for this application. Must be >=1.
     threads_max      mandatory 	Number of threads allowed for this application. Must be >=1.
     prio_max         mandatory 	Maximal value of thread priority from range: 1 (lowest) .. 255 (highest).
-    fpu 	     optional 	FPU enable flag. 0 - application does not use FPU. 1 - application use FPU.
+    fpu              optional   FPU enable flag. 0 - application does not use FPU. 1 - application use FPU.
     malloc_strategy  optional   Memory allocating strategy (on_startup | on_pagefault).
     devices          optional   Comma separated list of device names.
     memory           optional   Comma separated list of named memory names.
