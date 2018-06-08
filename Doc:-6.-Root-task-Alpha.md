@@ -4,10 +4,10 @@ Root-task is initial application in L4 based operation system. Root-task is priv
 
 The following actions must be doing by Alpha:
 
-1. read Alpha runtime configuration with description of system resources and application list;
-1. create address space and thread for each application from application list and run it;
-1. process pagefault requests from applications in runtime;
-1. process alpha's requests from applications.
+* read Alpha runtime configuration with description of system resources and application list;
+* create address space and thread for each application from application list and run it;
+* process pagefault requests from applications in runtime;
+* process alpha's requests from applications.
 
 ## 6.2 Configuration parameters
 
