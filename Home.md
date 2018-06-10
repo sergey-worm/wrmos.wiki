@@ -50,7 +50,7 @@ WrmOS documentation consists from next clauses:
 
 ## 4. Downloads
 
-WrmOS sources can by downloaded from github.
+WrmOS sources can be downloaded from github.
 
     git clone https://github.com/sergey-worm/wrmos.git
 
