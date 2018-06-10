@@ -62,7 +62,7 @@ WrmOS and all its parts are distributed under the MIT license.
 
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code. 
 
-For distribution WrmOS under other licensing please mail to sergey.worm@gmail.com.
+For distribution WrmOS under other licensing please write a message in [contact form](https://wrmlab.org/contact).
 
 ## 6. Articles
 
