@@ -47,7 +47,7 @@ After all parameters must be including of cfg/base.cfg file:
 
 ## 2.4 Platform configuration parameters
 
-Platform configuration file is locate in cfg/plt directory and must contents the next parameters:
+Platform configuration file is locate in _cfg/plt/_ directory and must contents the next parameters:
 
     Parameter         Description                            Example
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
