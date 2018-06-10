@@ -4,7 +4,7 @@ WrmOS has make based building system. It allows easy to modify the build system 
 
 WrmOS contains the next directories:
 * **mk/** — Makefiles.
-* **cfg/** — Configuration files. This directory contains project configurations that describe target system parameters, building parameters, toolchain path, kernel parameters, list of target applications, alpha config and other. See configuration clause for detail.
+* **cfg/** — Configuration files. This directory contains project configurations that describe target system parameters, building parameters, toolchain path, kernel parameters, list of target applications, alpha config and other. See [configuration](https://github.com/sergey-worm/wrmos/wiki/Doc:-2.-Configuration) clause for detail.
 * **lib/** — Libraries. Each library has own directory. It contents C/C++ sources, header-files, and Makefile to build library. Some libraries may contents header-files only.
 * **krn/** — Kernel sources. It includes kernel common part and arch part.
 * **app/** — Applications. Each application has own directory. It contents C/C++ sources, header-files, and Makefile to build application.
