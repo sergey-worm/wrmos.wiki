@@ -28,7 +28,7 @@ While building in Makefiles and configuration files are available the next varia
 
 ## 2.3 Project configuration parameters
 
-Project configuration file is locate in cfg/prj directory and must contents the next parameters:
+Project configuration file is locate in _cfg/prj/_ directory and must contents the next parameters:
 
     Parameter    Description                           Example
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
