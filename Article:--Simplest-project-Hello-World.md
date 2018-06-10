@@ -205,3 +205,4 @@ As result we will see output:
     [ldr]   4  config.alph       0x603278d4       343  'APPLICAT ...'
     [ldr]   5  hello.elf         0x60328000     64204  'ELF ...'
     [ldr]
+    [ldr]  ...
