@@ -21,7 +21,7 @@ During building the following steps are taken:
 
 ## 1.2 Configuration
 
-Project parameters can be specified in cfg/prj/project-file-name.prj. Project parameters include:
+Project parameters can be specified in _cfg/prj/project-file-name.prj_. Project parameters include:
 
 * target system parameters (CPU, memory, base system devices, system clock frequency, ...)
 * libraries build parameters (debug flags)
