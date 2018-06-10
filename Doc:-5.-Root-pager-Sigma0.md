@@ -13,6 +13,6 @@ The following actions must be doing by Sigma0:
 
 Sigma0 has the next configuration parameters:
 
-    Name    Location    Description
+    Name          Location                     Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-    usr_app_dbg 	cfg/prj/<project-name>.prj 	Applications debug flag.
+    usr_app_dbg   cfg/prj/<project-name>.prj   Applications debug flag.
