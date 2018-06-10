@@ -1,4 +1,4 @@
-The best way to learn a WrmOS is to use it. So, this article provide step-by-step manual how to build and run your own project Hello World. At first we will build Hello project from WrmOS examples. Then we will create new external project.
+The best way to learn WrmOS is to use it. So, this article provide step-by-step manual how to build and run your own project Hello World. At first we will build Hello project from WrmOS examples. Then we will create new external project.
 
 ## 1. Hello World example
 
