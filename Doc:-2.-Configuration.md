@@ -127,7 +127,7 @@ Alpha run-time configuration contents 3 sections:
 Configuration file format has the following rules:
 
 * every line starting from '#' is comment and ignored;
-* every section is started from its name - DEVICES, MEMORY or APPLICATIONS.
+* every section is started from its name — DEVICES, MEMORY or APPLICATIONS.
 
 ### Device table
 
@@ -153,15 +153,15 @@ The named memory table has the view:
             #name      sz      access  cached  contig
             uart_buf   0x1000  rw      0       1
 
-Named memory table describes of named memory regions. Named memory needs to allows to user applications use memory with required properties - size, access permissions, cached or not, contiguous or not. Table starts from key word MEMORY. Every table row corresponds to one memory region. Table consists from 5 columns:
+Named memory table describes of named memory regions. Named memory needs to allows to user applications use memory with required properties — size, access permissions, cached or not, contiguous or not. Table starts from key word MEMORY. Every table row corresponds to one memory region. Table consists from 5 columns:
 
     Column  Field name  Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     1       name        Name of memory region. This name will be used by user application to get access to it.
     2       size        Size of memory region in bytes.
     3       access      Access permissions of memory region. Value may be combination of: 'r', 'w' and 'x'.
-    4       cached      Cached flag of memory region. 0 - not cached, 1 - cached.
-    5      contiguous   Contiguous flag of memory region. 0 - not contiguous, 1 - contiguous.
+    4       cached      Cached flag of memory region. 0 — not cached, 1 — cached.
+    5      contiguous   Contiguous flag of memory region. 0 — not contiguous, 1 — contiguous.
 
 ### Application table
 
@@ -189,14 +189,14 @@ Application table describes of user application and there parameters. This will 
     Name             Mandatory  Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     name             mandatory  Application name.
-    short_name       mandatory  Application short name - 4 characters. It is used to prefixed application output.
+    short_name       mandatory  Application short name — 4 characters. It is used to prefixed application output.
     file_path        mandatory  Path to executable file path in RAMFS. It has view "ramfs:/filename.elf".
     stack_size       mandatory  Stack size for main (first) thread in application.
     heap_size        optional   Size of memory that root-task Alpha will give to application on its startup.
     aspaces_max      mandatory  Number of address spaces allowed for this application. Must be >=1.
     threads_max      mandatory 	Number of threads allowed for this application. Must be >=1.
     prio_max         mandatory 	Maximal value of thread priority from range: 1 (lowest) .. 255 (highest).
-    fpu              optional   FPU enable flag. 0 - application does not use FPU. 1 - application use FPU.
+    fpu              optional   FPU enable flag. 0 — application does not use FPU. 1 — application use FPU.
     malloc_strategy  optional   Memory allocating strategy (on_startup | on_pagefault).
     devices          optional   Comma separated list of device names.
     memory           optional   Comma separated list of named memory names.
