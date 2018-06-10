@@ -21,7 +21,7 @@ Alpha has the next configuration parameters:
 
 As mentioned above, only Alpha can create/delete/modify address spaces and threads, and do other privileged system calls. Also at Alpha startup it gets all system resources (memory, devices, IRQs, ...) and control access to them.
 
-To control access of user applications to OS resources (address spaces, threads, system devices, ...) Alpha supports Alpha calls — IPC messages with certain label and format. Alpha calls are used by WrmOS API to do some actions. The description of Alpha calls is listed below:
+To control access of user applications to OS resources (address spaces, threads, system devices, ...) Alpha supports Alpha calls — IPC messages with certain label and format. Alpha calls are used by [WrmOS API](/sergey-worm/wrmos/wiki/Doc:-7.-WrmOS-API) to do some actions. The description of Alpha calls is listed below:
 
     Alpha call             WrmOS API               Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
