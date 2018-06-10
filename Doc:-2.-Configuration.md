@@ -41,7 +41,7 @@ Project configuration file is locate in _cfg/prj/_ directory and must contents t
     usr_krn_log  Kernel logging enable flag.           usr_krn_log = 1
     usr_ramfs    List of RAMFS files.                  usr_ramfs += config.alph:$(wrmdir)/cfg/alph/hello.alph
 
-After all parameters must be including of cfg/base.cfg file:
+After all parameters must be including of _cfg/base.cfg_ file:
 
 `include $(wrmdir)/cfg/base.cfg`
 
