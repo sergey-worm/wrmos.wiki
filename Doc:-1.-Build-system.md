@@ -49,7 +49,7 @@ Build system support the next options:
 
 ## 1.4 Building
 
-Before building need to create project configuration file. See [configuration](https://github.com/sergey-worm/wrmos/wiki/Doc:-2.-Configuration) clause for detail. Also may be used predefined demo WrmOS projects - "hello" and "console".
+Before building need to create project configuration file. See [configuration](https://github.com/sergey-worm/wrmos/wiki/Doc:-2.-Configuration) clause for detail. Also may be used predefined demo WrmOS projects — "hello" and "console".
 
 Build starts by command:
 
