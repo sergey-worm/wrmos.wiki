@@ -184,7 +184,7 @@ The application table has the view:
             args:             arg1=123, arg2=345
         }
 
-Application table describes of user applications and their parameters. This will use by root-task Alpha to start applications on system startup. Every application description is started by line with character '{' and terminated by line with character '}'. Between  this lines there is a application parameters. Every parameter there is in separate line. Parameter starts from "parameter-name:", after that there is a parameter value. There are the next parameters:
+Application table describes of user applications and their parameters. It will be used by root-task Alpha to start applications on system startup. Every application description is started by line with character '{' and terminated by line with character '}'. Between  this lines there is a application parameters. Every parameter there is in separate line. Parameter starts from "parameter-name:", after that there is a parameter value. There are the next parameters:
 
     Name             Mandatory  Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
