@@ -3,7 +3,7 @@
 All configuration files generally are located in cfg/ directory. It contains project configurations that describe target system parameters, building parameters, toolchain path, kernel parameters, list of target applications, alpha configuration and other. For convenience all files are grouping at 3 directories:
 * **cfg/plt/** — Platform configurations. They describe target platform parameters - CPU, memory, clock frequency, timer, UART and MMU.
 * **cfg/prj/** — Project configurations. They describe building parameters, list of applications, path to toolchain. Here including platform file from cfg/plt/ directory and specify alpha configuration file from cfg/alph/.
-* **cfg/alph/** — Root-task configurations. They are processing by root-task Alpha in run-time. They describe applications to run and there capabilities.
+* **cfg/alph/** — Root-task configurations. They are processing by root-task Alpha in run-time. They describe applications to run and their capabilities.
 
 Some mandatory parameters are defined in cfg/base.cfg.
 
