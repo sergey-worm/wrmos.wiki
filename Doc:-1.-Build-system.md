@@ -70,7 +70,7 @@ This file may be loaded on target board or run on QEMU virtual machine:
 
 ## 1.5 Building of external project
 
-In previous clause was described how to build example preconfigured project _Hello_ for architecture _x86_. In this example was used files (configuration, libraries, applications) from WrmOS directory. For real project need to create own configuration, libraries and applications. To do not modify original WrmOS directory exist ability to build external projects.
+In previous clause was described how to build example preconfigured project _Hello_ for architecture _x86_. In this example was used files (configuration, libraries, applications) from WrmOS directory. For real project need to create own configuration, libraries and applications. To do not modify original WrmOS directory there is ability to build external projects.
 
 For this need to create external directory such is describing below:
 
