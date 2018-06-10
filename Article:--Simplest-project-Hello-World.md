@@ -56,7 +56,7 @@ As result we will see output:
 
 ## 2. Create new external project
 
-The usual use case of WrmOS is work with external projects. It is allow do not modifying original WrmOS sources.
+The usual use case of WrmOS is work with external projects. It allows to do not modifying original WrmOS sources.
 
 ### Step 2.1. Get cross-platform toolchain
 
