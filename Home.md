@@ -54,6 +54,8 @@ WrmOS sources can be downloaded from github.
 
     git clone https://github.com/sergey-worm/wrmos.git
 
+Also may be used [zip archive](/wrmlab/wrmos/archive/master.zip).
+
 ## 5. Licensing
 
 WrmOS and all its parts are distributed under the MIT license.
