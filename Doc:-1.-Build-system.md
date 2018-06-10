@@ -86,11 +86,11 @@ For this need to create external directory such is describing below:
                              +- ext-app-name-2
                              +- ext-app-name-...
 
-and to specify building option _E=<ext-project-dir>_ while run building:
+and to specify building option _E=ext-project-dir_ while run building:
 
     make build P=<ext-project-dir>/cfg/prj/hello-qemu-x86.prj \
                B=../build/hello-qemu-x86 E=<ext-project-dir> -j
 
-In this case build system will use configuration, libraries and applications from _<ext-project-dir>_. If original WrmOS directory is containing libraries and applications with same name as _<ext-project-dir>_, build system will use instance from _<ext-project-dir>_. This allows to override original WrmOS instances.
+In this case build system will use configuration, libraries and applications from _ext-project-dir_. If original WrmOS directory is containing libraries and applications with same name as _ext-project-dir_, build system will use instance from _ext-project-dir_. This allows to override original WrmOS instances.
 
 See additional information in the article [Simplest project Hello World](https://github.com/sergey-worm/wrmos/wiki/Article:--Simplest-project-Hello-World).
