@@ -29,7 +29,7 @@ L4 system calls and helpers for them are wrapped by C-functions, that is listed 
 
 ## 7.3 WrmOS API
 
-WrmOS API gives all OS objects such applications, threads, mutexes, devices and other. All functions are located in _lib/wrmos/inc/wrm__*_.h_. They are listed below.
+WrmOS API provides control for all OS objects such applications, threads, mutexes, devices and other. All functions are located in _lib/wrmos/inc/wrm__*_.h_. They are listed below.
 
     Function                  Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
