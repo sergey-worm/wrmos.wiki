@@ -1,6 +1,6 @@
 ## 7.1 Overview
 
-One part of OS API is provide by L4 API, that is described in [L4 Kernel Reference Manual Version X.2](http://l4hq.org/docs/manuals/l4-x2-r6.pdf). Other part of OS API is WrmOS API, that is including system calls, Alpha calls and additional functions. WrmOS API partially cover L4 API.
+One part of OS API is provided by L4 API, that is described in [L4 Kernel Reference Manual Version X.2](http://l4hq.org/docs/manuals/l4-x2-r6.pdf). Other part of OS API is provided by WrmOS API, that is including system calls, Alpha calls and additional functions. WrmOS API partially cover L4 API.
 
 ## 7.2 L4 API
 
