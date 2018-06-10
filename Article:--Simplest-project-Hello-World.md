@@ -16,7 +16,7 @@ or download [zip archive](https://github.com/wrmlab/wrmos/archive/master.zip).
 
 ### Step 1.3. Build example project Hello
 
-Run building example project Hello for architecture ARM and platform Versatile Express Cortex-A9:
+Run building of example project Hello for architecture ARM and platform Versatile Express Cortex-A9:
 
     cd wrmos
     make build P=cfg/prj/hello-qemu-veca9.prj B=../build/hello-qemu-veca9 -j
