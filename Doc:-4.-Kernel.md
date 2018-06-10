@@ -38,13 +38,13 @@ Full description of L4 system calls there is in [L4 Kernel Reference Manual Vers
     System call         Privileged     L4 API                   Description
     - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
     Kernel Interface    any            l4_kip()                 Get Kernel Interface Page.
-    Exchange Registers  any            l4_exchange_registers() 	Read or modify thread parameters.
+    Exchange Registers  any            l4_exchange_registers()  Read or modify thread parameters.
     Thread Control      system         l4_thread_control()      Sigma0 or Alpha can create and delete thread.
     System Clock        any            l4_system_clock()        Get current system clock (in microseconds).
     Thread Switch       any            l4_thread_switch()       Release the CPU.
     Schedule            any            l4_schedule()            Change thread scheduling parameters.
     IPC                 any            l4_ipc()                 IPC is the fundamental operation for inter-process
-                                       l4_send()                communication and synchronization.
+                                       l4_send()                  communication and synchronization.
                                        l4_receive()             
     Unmap               any            l4_unmap()               Unmap memory from caller address space.
     Space Control       system         l4_space_control()       Sigma0 or Alpha can configure address space.
