@@ -31,7 +31,7 @@ The greatest development was the architecture SPARC and hardware on Gaisler LEON
 Other properties are listed below:
 * **Small and fast kernel** — L4 based microkernel very small and provides to user simple L4 API. It allows to control base system resources — CPU and memory.
 * **Simple API** — WrmOS API cover L4 API and provides simple C API. It allows to control OS resources — threads, applications, mutexes, semaphores, IRQs, devices.
-* **Real-time** — WrmOS kernel provides priority based scheduler. It allows to build hard real time projects and control CPU resources easy and predictably.
+* **Real-time** — WrmOS kernel provides priority based scheduler. It allows to build hard real-time projects and control CPU resources easy and predictably.
 * **Good for embedded systems** — WrmOS has small CPU and memory overheads. It allows to use OS for weak hardware or for high-loaded projects.
 * **w4linux — combine real-time and flexibility** — There is w4linux project that run paravirtualized Linux on top of WrmOS. It allows to combine real-time part of project (for example Machine Control) and wealth of software that provides Linux (for example drivers, web services, communications).
 
