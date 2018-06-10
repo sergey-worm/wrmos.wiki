@@ -52,6 +52,7 @@ As result we will see output:
     [ldr]   4  config.alph       0x603278ec       516  '# config ...'
     [ldr]   5  hello.elf         0x60328000     64204  'ELF ...'
     [ldr]
+    [ldr]  ...
 
 ## 2. Create new external project
 
